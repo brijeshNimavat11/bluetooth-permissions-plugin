@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<plugin id="cordova-plugin-android12-bluetooth-permissions"
+        version="1.0.0"
+        xmlns="http://apache.org/cordova/ns/plugins/1.0"
+        xmlns:android="http://schemas.android.com/apk/res/android">
+  <name>Android 12+ Bluetooth Permissions (Minimal)</name>
+
+  <platform name="android">
+    <!-- Cordova Android 10+ (cordova-android 13+): manifest at app/src/main -->
+    <config-file target="app/src/main/AndroidManifest.xml" parent="/manifest">
+      <uses-feature android:name="android.hardware.bluetooth_le" android:required="false" />
+      <uses-permission android:name="android.permission.BLUETOOTH_SCAN" android:usesPermissionFlags="neverForLocation"/>
+      <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+      <!-- If your app advertises, uncomment: -->
+      <!-- <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE" /> -->
+    </config-file>
+
+    <!-- Backward-compat for older cordova-android (pre app/ path) -->
+    <config-file target="AndroidManifest.xml" parent="/manifest">
+      <uses-feature android:name="android.hardware.bluetooth_le" android:required="false" />
+      <uses-permission android:name="android.permission.BLUETOOTH_SCAN" android:usesPermissionFlags="neverForLocation"/>
+      <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+      <!-- <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE" /> -->
+    </config-file>
+  </platform>
+</plugin>

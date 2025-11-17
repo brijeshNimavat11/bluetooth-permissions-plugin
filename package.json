@@ -1,0 +1,32 @@
+{
+  "name": "bluetooth-permissions-plugin",
+  "version": "1.0.0",
+  "description": "Adds Android 12+ Bluetooth runtime permissions to the manifest for Cordova/OutSystems apps.",
+  "license": "MIT",
+  "keywords": [
+    "ecosystem:cordova",
+    "cordova",
+    "cordova-android",
+    "cordova:plugin",
+    "bluetooth",
+    "permissions",
+    "outsystems"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brijeshnimavat/bluetooth-permissions-plugin.git"
+  },
+  "cordova": {
+    "id": "cordova-plugin-android12-bluetooth-permissions",
+    "platforms": ["android"]
+  },
+  "engines": {
+    "cordova": ">=10.0.0"
+  },
+  "cordovaDependencies": {
+    "cordova-android": ">=10.0.0"
+  },
+  "files": [
+    "plugin.xml"
+  ]
+}
